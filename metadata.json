@@ -1,0 +1,6 @@
+{
+  "name": "Apex Quantum AI",
+  "description": "Institutional Grade Autonomous AI Trading Ecosystem for paper and live-simulated assets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
